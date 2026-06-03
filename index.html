@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analisis Kebocoran Data & Keamanan Siber Indonesia (2020-2026)</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <div id="loader">
+        <div class="scanner">
+            <p>INITIALIZING SECURE PROTOCOLS...</p>
+            <div class="bar"></div>
+        </div>
+    </div>
+
+    <button id="backToTop" title="Kembali ke atas"><i class="fas fa-chevron-up"></i></button>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo"><i class="fas fa-shield-halved"></i> CYBER<span>ANALYSIS</span></a>
+            <ul class="nav-links">
+                <li><a href="#beranda" class="active">Beranda</a></li>
+                <li><a href="#profil">Profil</a></li>
+                <li><a href="#kasus">Studi Kasus</a></li>
+                <li><a href="#analisis">Analisis</a></li>
+                <li><a href="#statistik">Statistik</a></li>
+                <li><a href="#kesimpulan">Kesimpulan</a></li>
+                <li><a href="#referensi">Referensi</a></li>
+            </ul>
+            <div class="theme-toggle">
+                <i class="fas fa-moon" id="theme-icon"></i>
+            </div>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </div>
+    </nav>
+
+    <header id="beranda" class="section hero-section">
+        <div class="hero-content">
+            <span class="badge">Tugas Kuliah Teknologi Informasi</span>
+            <h1>Analisis Kasus Pelanggaran Teknologi Informasi & Keamanan Siber di Indonesia (2020–2026)</h1>
+            <p>Sebuah kajian akademis mendalam mengenai kerentanan infrastruktur digital, dampak sosial-ekonomi, dan rekomendasi strategis penegakan kedaulatan data nasional.</p>
+            <div class="hero-objectives">
+                <h3><i class="fas fa-crosshairs"></i> Tujuan Penelitian</h3>
+                <ul>
+                    <li>Mengidentifikasi pola serangan siber terbesar di Indonesia dalam rentang 2020-2026.</li>
+                    <li>Menganalisis dampak kelemahan sistem terhadap kerugian data masyarakat.</li>
+                    <li>Merumuskan solusi preventif dan regulatif bagi pemerintah korporasi, dan publik.</li>
+                </ul>
+            </div>
+            <a href="#kasus" class="btn-primary">Mulai Eksplorasi Kasus <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="hero-banner">
+            <div class="cyber-globe">
+                <i class="fas fa-network-wired"></i>
+            </div>
+        </div>
+    </header>
+
+    <section id="profil" class="section profil-section">
+        <h2 class="section-title">Profil Penulis</h2>
+        <div class="profile-card">
+            <div class="profile-img">
+                <i class="fas fa-user-shield"></i>
+            </div>
+            <div class="profile-info">
+                <table>
+                    <tr><td><strong>Nama</strong></td><td>: MUJADI</td></tr>
+                    <tr><td><strong>NIM</strong></td><td>: B421240001</td></tr>
+                    <tr><td><strong>Program Studi</strong></td><td>: ILMU KOMPUTER
+
+                    </td></tr>
+                    <tr><td><strong>Mata Kuliah</strong></td><td>: ETIKA PROFESI</td></tr>
+                    <tr><td><strong>Universitas</strong></td><td>: MUHAMMADIYAH BOGOR RAYA</td></tr>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section id="kasus" class="section kasus-section">
+        <h2 class="section-title">Studi Kasus Kronologis (2020 - 2026)</h2>
+        <div class="timeline">
+            
+            <div class="timeline-item left animate-scroll">
+                <div class="timeline-content">
+                    <span class="date">Mei 2020</span>
+                    <h3>Kebocoran Data Tokopedia</h3>
+                    <p><strong>Latar Belakang:</strong> Peretasan salah satu platform e-commerce terbesar di Indonesia yang mengakibatkan penjualan data pengguna di forum peretas.</p>
+                    <p><strong>Kronologi:</strong> Peretas mengklaim telah meretas basis data Tokopedia dan mengeksploitasi celah pada fungsi API. Data sebanyak 91 juta pengguna dijual seharga $5.000 di RaidForums.</p>
+                    <p><strong>Dampak:</strong> Ekspos data sensitif (nama, email, hash password, nomor telepon). Risiko serangan *phishing* dan *credential stuffing* meningkat drastis.</p>
+                    <p><strong>Solusi:</strong> Kewajiban implementasi enkripsi ujung-ke-ujung (E2EE), pembaruan algoritma hashing password, dan audit keamanan pihak ketiga secara berkala.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item right animate-scroll">
+                <div class="timeline-content">
+                    <span class="date">Mei 2021</span>
+                    <h3>Kebocoran Data BPJS Kesehatan</h3>
+                    <p><strong>Latar Belakang:</strong> Kebocoran data jaminan kesehatan nasional yang dikelola oleh lembaga pemerintah, mencakup data penduduk hidup dan meninggal.</p>
+                    <p><strong>Kronologi:</strong> Akun beridentitas "Kotz" menjual data yang diduga kuat milik BPJS Kesehatan di RaidForums. Data tersebut diambil dari server yang terhubung online melalui celah otentikasi.</p>
+                    <p><strong>Dampak:</strong> 279 juta data penduduk (termasuk NIK, nomor HP, alamat, dan gaji) bocor, memicu ancaman pemalsuan identitas skala masif.</p>
+                    <p><strong>Solusi:</strong> Pembatasan hak akses (Zero Trust Architecture), pemisahan jaringan database kritis, dan pengesahan regulasi ketat PDP.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item left animate-scroll">
+                <div class="timeline-content">
+                    <span class="date">Juni 2024</span>
+                    <h3>Ransomware Pusat Data Nasional (PDNS 2)</h3>
+                    <p><strong>Latar Belakang:</strong> Kelumpuhan total pada infrastruktur awan pemerintah yang dikelola oleh Kominfo akibat varian baru ransomware.</p>
+                    <p><strong>Kronologi:</strong> Kelompok peretas *Brain Cipher* mengeksploitasi kelemahan Windows Defender di server PDNS 2 Surabaya, mengenkripsi seluruh mesin virtual (VM), dan meminta tebusan milyaran rupiah.</p>
+                    <p><strong>Dampak:</strong> Gangguan fatal pada layanan imigrasi bandara, beasiswa kemendikbud, serta hilangnya data puluhan instansi pemerintah karena absennya *backup* otomatis.</p>
+                    <p><strong>Solusi:</strong> Kewajiban redundansi data (*disaster recovery center* aktif), peningkatan SDM siber, serta audit kepatuhan ISO 27001 secara independen.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item right animate-scroll">
+                <div class="timeline-content">
+                    <span class="date">Akhir 2024 - 2026</span>
+                    <h3>Kebocoran Data KPU Indonesia</h3>
+                    <p><strong>Latar Belakang:</strong> Kebocoran data pemilih tetap yang berulang kali terjadi di tengah momentum politik nasional.</p>
+                    <p><strong>Kronologi:</strong> Aktor ancaman mengeksploitasi hak akses admin (miskonfigurasi) pada aplikasi DPT Online, mengunduh data mentah, dan membagikannya di forum gelap.</p>
+                    <p><strong>Dampak:</strong> Erosi kepercayaan publik terhadap integritas pemilu, paparan data NIK, serta manipulasi informasi berbasis geografi pemilih.</p>
+                    <p><strong>Solusi:</strong> Penerapan penandatanganan digital (digital signature) pada log data, pengujian penetrasi (Pen-test) sebelum aplikasi dirilis, dan penegakan sanksi denda UU PDP.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="analisis" class="section analisis-section">
+        <h2 class="section-title">Analisis Perbandingan & Akar Masalah</h2>
+        <div class="grid-container">
+            <div class="card bg-glass animate-scroll">
+                <h3><i class="fas fa-equals text-cyan"></i> Persamaan Kasus</h3>
+                <p>Semua kasus melibatkan eksfiltrasi data pribadi skala masif, mengeksploitasi kerentanan pada otentikasi/hak akses sistem, dan diakhiri dengan monetisasi data di forum gelap internasional (*Dark Web*).</p>
+            </div>
+            <div class="card bg-glass animate-scroll">
+                <h3><i class="fas fa-not-equal text-cyan"></i> Perbedaan Kasus</h3>
+                <p>Kasus Tokopedia didorong oleh motif ekonomi murni pada sektor swasta. Kasus BPJS dan KPU menargetkan identitas birokrasi, sedangkan serangan PDNS 2024 berjenis pemerasan destruktif (Ransomware) yang melumpuhkan operasional fisik negara.</p>
+            </div>
+            <div class="card bg-glass animate-scroll">
+                <h3><i class="fas fa-exclamation-triangle text-cyan"></i> Faktor Penyebab Utama</h3>
+                <ul>
+                    <li>Kurangnya budaya *Cyber Awareness* di tingkat manajerial.</li>
+                    <li>Absennya kebijakan cadangan (*backup*) data yang terdistribusi dan terenkripsi.</li>
+                    <li>Pembaruan keamanan (patching) yang terlambat pada sistem operasi server.</li>
+                </ul>
+            </div>
+            <div class="card bg-glass animate-scroll">
+                <h3><i class="fas fa-users-viewfinder text-cyan"></i> Dampak terhadap Masyarakat</h3>
+                <p>Meningkatnya kasus penipuan berbasis *social engineering*, kebocoran finansial akibat pembobolan rekening online, serta kerugian imaterial berupa hilangnya hak privasi warga negara secara permanen.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="statistik" class="section statistik-section">
+        <h2 class="section-title">Visualisasi Data & Statistik</h2>
+        <div class="charts-wrapper">
+            <div class="chart-container bg-glass animate-scroll">
+                <h3>Estimasi Jumlah Data Bocor (Dalam Juta)</h3>
+                <canvas id="leakChart"></canvas>
+            </div>
+            <div class="chart-container bg-glass animate-scroll">
+                <h3>Distribusi Jenis Serangan Siber (2020-2026)</h3>
+                <canvas id="typeChart"></canvas>
+            </div>
+        </div>
+    </section>
+
+    <section id="kesimpulan" class="section kesimpulan-section">
+        <h2 class="section-title">Kesimpulan & Rekomendasi</h2>
+        <div class="kesimpulan-box bg-glass animate-scroll">
+            <h3><i class="fas fa-clipboard-check text-cyan"></i> Kesimpulan Penelitian</h3>
+            <p>Keamanan siber di Indonesia dalam periode 2020–2026 menunjukkan status "Rentan Menengah". Lemahnya koordinasi antar-lembaga dan lambatnya adopsi standar kepatuhan digital membuat data nasional menjadi target empuk aktor ancaman global. Penegakan penuh UU PDP menjadi kunci mutlak di masa depan.</p>
+        </div>
+        <div class="grid-container recommendations">
+            <div class="card border-cyan animate-scroll">
+                <h4><i class="fas fa-landmark"></i> Untuk Pemerintah</h4>
+                <p>Membentuk badan audit siber independen di bawah BSSN, mempercepat implementasi teknis UU PDP, dan mewajibkan arsitektur data nasional yang terdesentralisasi.</p>
+            </div>
+            <div class="card border-cyan animate-scroll">
+                <h4><i class="fas fa-building"></i> Untuk Perusahaan</h4>
+                <p>Mengalokasikan minimal 10-15% anggaran TI untuk lini pertahanan siber, mengadakan latihan simulasi *phishing* rutin bagi karyawan, dan menerapkan enkripsi data dinamis.</p>
+            </div>
+            <div class="card border-cyan animate-scroll">
+                <h4><i class="fas fa-user-lock"></i> Untuk Masyarakat</h4>
+                <p>Mengaktifkan Two-Factor Authentication (2FA) di semua akun digital, menggunakan pengelola kata sandi (*Password Manager*), serta bijak membagikan data identitas di media sosial.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="referensi" class="section referensi-section">
+        <h2 class="section-title">Referensi & Sumber Data Resmi</h2>
+        <div class="bg-glass references-list">
+            <ul>
+                <li><i class="fas fa-file-invoice"></i> <strong>Badan Siber dan Sandi Negara (BSSN)</strong> - *Laporan Tahunan Lanskap Keamanan Siber Indonesia*.</li>
+                <li><i class="fas fa-newspaper"></i> <strong>Kementerian Komunikasi dan Informatika RI</strong> - *Siaran Pers Penanganan Insiden Kiber PDNS 2*.</li>
+                <li><i class="fas fa-globe"></i> <strong>Tempo.co & Kompas.com (2020-2026)</strong> - *Arsip Digital Investigasi Kebocoran Data Tokopedia, BPJS, dan KPU*.</li>
+                <li><i class="fas fa-book"></i> <strong>Undang-Undang Nomor 27 Tahun 2022</strong> tentang *Pelindungan Data Pribadi (UU PDP)*.</li>
+            </ul>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 TI-Project. Dibuat dengan <i class="fas fa-heart text-cyan"></i> untuk Tujuan Akademis Keamanan Informasi.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
